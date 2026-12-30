@@ -16,13 +16,13 @@ My personal interactive portfolio on my past and current projects. A craftful ex
 
 [Portfolio](https://ryanhung.app)
 
-**02 / [NODAL](https://github.com/ryanhung919/nodal)**
+**02 / [BABYLON](https://github.com/ryanhung919/babylon)**
 
-Full-stack task management platform with role-based access control, cross-department task and schedule tracking, as well as reporting dashboards.
+A Rust harness for AI coding agents. It runs inside the hooks of Claude Code and Codex, gives an agent each repository's instructions before its first file edit there, and refuses commands that break that repository's rules.
 
-`Next.js` · `TypeScript` · `Supabase` · `PostgreSQL`
+`Rust` · `Claude Code` · `Codex` · `MCP` · `GitHub Actions`
 
-[Live Application](https://x-men-rosy.vercel.app/)
+[Case Study](https://ryanhung.app/work/babylon)
 
 **03 / [SMU × UBS](https://github.com/garrikyx/avengers-fyp-is484)**
 
