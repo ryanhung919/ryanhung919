@@ -18,7 +18,7 @@ My personal interactive portfolio on my past and current projects. A craftful ex
 
 **02 / [BABYLON](https://github.com/ryanhung919/babylon)**
 
-A Rust harness for AI coding agents. It runs inside the hooks of Claude Code and Codex, gives an agent each repository's instructions before its first file edit there, and refuses commands that break that repository's rules.
+An agent-agnostic Rust harness for AI coding agents. It runs inside Claude Code and Codex hooks, delivers repository-specific instructions before an agent’s first file edit, and enforces repository rules at the tool-execution boundary. It also scaffolds new Python, TypeScript and Rust projects with development tooling, tests, Git hooks and CI, then verifies and publishes them to GitHub.
 
 `Rust` · `Claude Code` · `Codex` · `MCP` · `GitHub Actions`
 
