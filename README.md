@@ -8,7 +8,7 @@ I build ideas into solutions with a priority on performance and craftful user ex
 
 ### SELECTED WORK
 
-**01 / [OMNIS](https://ryanhung.app)**
+**01 / [My Portfolio Website](https://ryanhung.app)**
 
 My personal interactive portfolio on my past and current projects. A craftful experience of thoughtful engineering and interactive motion.
 
