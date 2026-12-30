@@ -8,7 +8,15 @@ I build ideas into solutions with a priority on performance and craftful user ex
 
 ### SELECTED WORK
 
-**01 / [NODAL](https://github.com/ryanhung919/nodal)**
+**01 / [OMNIS](https://ryanhung.app)**
+
+My personal interactive portfolio on my past and current projects. A craftful experience of thoughtful engineering and interactive motion.
+
+`TypeScript` · `React` · `Vite` · `GSAP` · `FFmpeg` · `Cloudflare Workers` · `Chrome DevTools` · `Lighthouse`
+
+[Portfolio](https://ryanhung.app)
+
+**02 / [NODAL](https://github.com/ryanhung919/nodal)**
 
 Full-stack task management platform with role-based access control, cross-department task and schedule tracking, as well as reporting dashboards.
 
@@ -16,21 +24,13 @@ Full-stack task management platform with role-based access control, cross-depart
 
 [Live Application](https://x-men-rosy.vercel.app/)
 
-**02 / [SMU × UBS](https://github.com/garrikyx/avengers-fyp-is484)**
+**03 / [SMU × UBS](https://github.com/garrikyx/avengers-fyp-is484)**
 
 Capstone project on finance trading infrastructure telemetry, real-time alerting system, and NLP queries. Sensitive data redacted, built with synthetic data. Contributed to rule engine, snapshot data delivery, anomaly detection, metric aggregation, and test automation.
 
 `Python` · `FastAPI` · `Redis` 
 
 [Selected contribution: Snapshot Emitter](https://github.com/garrikyx/avengers-fyp-is484/pull/37)
-
-**03 / [OMNIS](https://ryanhung.app)**
-
-My personal interactive portfolio on my past and current projects. A craftful experience of thoughtful engineering and interactive motion.
-
-`TypeScript` · `React` · `Vite` · `GSAP` · `FFmpeg` · `Cloudflare Workers` · `Chrome DevTools` · `Lighthouse`
-
-[Portfolio](https://ryanhung.app)
 
 ---
 
